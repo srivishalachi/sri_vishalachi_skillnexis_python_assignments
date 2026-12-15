@@ -1,0 +1,14 @@
+{
+    "name": "Arun",
+    "age": 21,
+    "department": "ECE",
+    "college": "SSN College of Engineering",
+    "year": 3,
+    "skills": [
+        "Python",
+        "C++",
+        "Verilog"
+    ],
+    "is_student": true,
+    "cgpa": 8.5
+}
